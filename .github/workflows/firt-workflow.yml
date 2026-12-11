@@ -1,15 +1,19 @@
 name: first workflow
 on:
-    push:
-        branches:
-            "main"
+  push:
+    branches: "main"
 jobs:
   first-workflow:
     name: first job
     runs-on: ubuntu-latest
     steps:
-      - name: run bash commend
-        run: echo "first workflow"
-        shell: bash 
+      - name: run bash befor checkout
+        run: ls
+        shell: bash
 
+      - name: Check out repository
+        uses: actions/checkout@v6
 
+      - name: run bash after
+        run: ls
+        shell: bash
