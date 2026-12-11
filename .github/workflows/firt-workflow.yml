@@ -5,11 +5,11 @@ on:
             "main"
 jobs:
   first-workflow
-   name: first job
-   run-on: ubuntu-latest
-   steps:
-    - name: run bash commend
-      run: echo "first workflow"
-      shell: bash 
+    name: first job
+    run-on: ubuntu-latest
+    steps:
+      - name: run bash commend
+        run: echo "first workflow"
+        shell: bash 
 
 
