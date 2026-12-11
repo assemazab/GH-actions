@@ -1,12 +1,12 @@
 name: first workflow
 on:
     push:
-        branch:
+        branches:
             "main"
 jobs:
-  first-workflow
+  first-workflow:
     name: first job
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: run bash commend
         run: echo "first workflow"
